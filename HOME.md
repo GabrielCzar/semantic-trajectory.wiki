@@ -1,0 +1,1 @@
+This Wiki contains information general about semantic trajectory REST API.
